@@ -23,8 +23,8 @@
     <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="54"/><circle class="prg" id="prg" cx="60" cy="60" r="54"/></svg>
     <span class="face"><svg class="ico" id="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
   </button>
-  <div class="meta">Чуйте автора<span class="t" id="t">0:00 / 0:53</span></div>
-  <div class="skips"><button class="sk" data-d="-10">↺ 10 сек.</button><button class="sk" data-d="10">10 сек. ↻</button></div>
+  <div class="meta">Чуйте автора</div>
+  <div class="seek"><span class="t" id="cur">0:00</span><input type="range" id="seek" min="0" max="1000" step="1" value="0" aria-label="Позиция в записа"><span class="t" id="dur">0:53</span></div>
   <p class="err" id="err" hidden>Записът не се зареди. Проверете интернет връзката и опитайте отново.</p>
   <audio id="au" preload="metadata" src="/assets/audio/neka-dnite-mi.mp3"></audio>
 
@@ -33,7 +33,7 @@
   <div class="sep" aria-hidden="true">· · ·</div>
   <div class="tools">Текст <button class="sk" id="minus" aria-label="По-малък текст">А−</button><button class="sk" id="plus" aria-label="По-голям текст">А+</button></div>
   
-  <div class="poem" id="poem"><p><span class="reveal">Денят започва обичайно - събуждам се и гледам вън,</span><span class="reveal">очите ми са още замъглени след снощния накъсан сън.</span></p><p><span class="reveal">И благодарен съм на Бога, че милостив е бил към мен,</span><span class="reveal">макар и облаци да има, приемам го за слънчев ден.</span></p><p><span class="reveal">А туй, че мястото до мен е топло е пак божествен дар,</span><span class="reveal">сърдити даже да сме били, и то си има няк&#x27;ъв чар.</span></p><p><span class="reveal">Жена ми станала е рано закуската да поднесе,</span><span class="reveal">а после си говорим мълчаливо, отпивайки горчивото кафе.</span></p><p><span class="reveal">И чакаме децата ни да звъннат и чуем ги с грижовен глас,</span><span class="reveal">а разберем ли че проблеми нямат, щастлив е бил денят за нас!</span></p><p class="sign reveal">04.12.2025 г.<br>(балчик)</p></div>
+  <div class="poem" id="poem"><p><span class="reveal">Денят започва обичайно - събуждам се и гледам вън,</span><span class="reveal">очите ми са още замъглени след снощния накъсан сън.</span></p><p><span class="reveal">И благодарен съм на Бога, че милостив е бил към мен,</span><span class="reveal">макар и облаци да има, приемам го за слънчев ден.</span></p><p><span class="reveal">А туй, че мястото до мен е топло е пак божествен дар,</span><span class="reveal">сърдити даже да сме били, и то си има няк&#x27;ъв чар.</span></p><p><span class="reveal">Жена ми станала е рано закуската да поднесе,</span><span class="reveal">а после си говорим мълчаливо, отпивайки горчивото кафе.</span></p><p><span class="reveal">И чакаме децата ни да звъннат и чуем ги с грижовен глас,</span><span class="reveal">а разберем ли че проблеми нямат, щастлив е бил денят за нас!</span></p><p class="sign reveal">04.12.2025 г.<br>гр. Балчик</p></div>
 
   <nav aria-label="Други стихове"><a href="/stariyat-album/"><small>← Предишен</small><span>Старият албум</span></a><a class="all" href="/#sadarzhanie">Всички стихове</a><a class="nx" href="/pitam-se/"><small>Следващ →</small><span>Питам се...</span></a></nav>
   <footer><b>Между морето и сърцето</b>Стихове и глас: д-р Красимир Кръчмаров</footer>
