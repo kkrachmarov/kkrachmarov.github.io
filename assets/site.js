@@ -21,13 +21,31 @@
   var au = document.getElementById('au');
   if (au) {
     var pb = document.getElementById('pb'), ico = document.getElementById('ico'), prg = document.getElementById('prg'),
-        t = document.getElementById('t'), err = document.getElementById('err');
+        err = document.getElementById('err');
+    // Лента за превъртане (създава се, ако страницата е от по-стара версия)
+    var seek = document.getElementById('seek');
+    if (!seek) {
+      var meta = document.querySelector('.meta');
+      var old = meta && meta.querySelector('.t');
+      var total = old ? old.textContent.split('/').pop().trim() : '–:––';
+      var box = document.createElement('div');
+      box.className = 'seek';
+      box.innerHTML = '<span class="t" id="cur">0:00</span><input type="range" id="seek" min="0" max="1000" step="1" value="0" aria-label="Позиция в записа"><span class="t" id="dur"></span>';
+      box.lastChild.textContent = total;
+      meta.parentNode.insertBefore(box, meta.nextSibling);
+      seek = document.getElementById('seek');
+    }
+    var cur = document.getElementById('cur'), dur = document.getElementById('dur');
     var PLAY = '<path d="M8 5v14l11-7z"/>', PAUSE = '<path d="M7 5h3.6v14H7zM13.4 5H17v14h-3.4z"/>';
     var fmt = function (s) { if (!isFinite(s)) return '–:––'; s = Math.floor(s); return Math.floor(s / 60) + ':' + ('0' + (s % 60)).slice(-2); };
+    var dragging = false;
     var paint = function () {
       var p = au.duration ? au.currentTime / au.duration : 0;
       prg.style.strokeDashoffset = 339.3 * (1 - p);
-      if (au.duration) t.textContent = fmt(au.currentTime) + ' / ' + fmt(au.duration);
+      if (!dragging) seek.value = Math.round(p * 1000);
+      seek.style.setProperty('--p', (seek.value / 10) + '%');
+      cur.textContent = fmt(au.currentTime);
+      if (au.duration) dur.textContent = fmt(au.duration);
     };
     var state = function (on) { ico.innerHTML = on ? PAUSE : PLAY; pb.setAttribute('aria-label', on ? 'Пауза' : 'Пусни записа'); };
     pb.addEventListener('click', function () {
@@ -35,10 +53,14 @@
       if (au.paused) { var r = au.play(); if (r && r.catch) r.catch(function () { err.hidden = false; }); }
       else au.pause();
     });
-    var skips = document.querySelectorAll('.skips .sk');
-    for (var j = 0; j < skips.length; j++) skips[j].addEventListener('click', function (e) {
-      if (!au.duration) return;
-      au.currentTime = Math.min(au.duration, Math.max(0, au.currentTime + Number(e.currentTarget.getAttribute('data-d'))));
+    seek.addEventListener('input', function () {
+      dragging = true;
+      seek.style.setProperty('--p', (seek.value / 10) + '%');
+      if (au.duration) cur.textContent = fmt(seek.value / 1000 * au.duration);
+    });
+    seek.addEventListener('change', function () {
+      dragging = false;
+      if (au.duration) au.currentTime = seek.value / 1000 * au.duration;
       paint();
     });
     au.addEventListener('play', function () { state(true); });
