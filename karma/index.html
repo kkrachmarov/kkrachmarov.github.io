@@ -23,8 +23,8 @@
     <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="54"/><circle class="prg" id="prg" cx="60" cy="60" r="54"/></svg>
     <span class="face"><svg class="ico" id="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
   </button>
-  <div class="meta">Чуйте автора<span class="t" id="t">0:00 / 0:53</span></div>
-  <div class="skips"><button class="sk" data-d="-10">↺ 10 сек.</button><button class="sk" data-d="10">10 сек. ↻</button></div>
+  <div class="meta">Чуйте автора</div>
+  <div class="seek"><span class="t" id="cur">0:00</span><input type="range" id="seek" min="0" max="1000" step="1" value="0" aria-label="Позиция в записа"><span class="t" id="dur">0:53</span></div>
   <p class="err" id="err" hidden>Записът не се зареди. Проверете интернет връзката и опитайте отново.</p>
   <audio id="au" preload="metadata" src="/assets/audio/karma.mp3"></audio>
 
@@ -33,7 +33,7 @@
   <div class="sep" aria-hidden="true">· · ·</div>
   <div class="tools">Текст <button class="sk" id="minus" aria-label="По-малък текст">А−</button><button class="sk" id="plus" aria-label="По-голям текст">А+</button></div>
   
-  <div class="poem" id="poem"><p><span class="reveal">На този свят пристигаме случайно, дори родените с любов.</span><span class="reveal">Какъв ще станеш е загатка в живота труден и суров.</span></p><p><span class="reveal">Да, някои са възпитани грижливо от своите майка и баща,</span><span class="reveal">с амбиции и със цел голяма, с осигурени важните неща.</span></p><p><span class="reveal">И често виждат удовлетворени добрият краен резултат:</span><span class="reveal">момичето е примерно актриса, сина - със докторат.</span></p><p><span class="reveal">А други пък растат фриволно в игри безгрижно и във плам,</span><span class="reveal">родителите им защото считат, че тя съдбата има план.</span></p><p><span class="reveal">А няма формула универсална и нито отговор готов.</span><span class="reveal">Помни - животът е неповторим и свиден, затуй живей го със любов !</span></p><p class="sign reveal">11.10.2025 г.<br>(балчик)</p></div>
+  <div class="poem" id="poem"><p><span class="reveal">На този свят пристигаме случайно, дори родените с любов.</span><span class="reveal">Какъв ще станеш е загатка в живота труден и суров.</span></p><p><span class="reveal">Да, някои са възпитани грижливо от своите майка и баща,</span><span class="reveal">с амбиции и със цел голяма, с осигурени важните неща.</span></p><p><span class="reveal">И често виждат удовлетворени добрият краен резултат:</span><span class="reveal">момичето е примерно актриса, сина - със докторат.</span></p><p><span class="reveal">А други пък растат фриволно в игри безгрижно и във плам,</span><span class="reveal">родителите им защото считат, че тя съдбата има план.</span></p><p><span class="reveal">А няма формула универсална и нито отговор готов.</span><span class="reveal">Помни - животът е неповторим и свиден, затуй живей го със любов !</span></p><p class="sign reveal">11.10.2025 г.<br>гр. Балчик</p></div>
 
   <nav aria-label="Други стихове"><a href="/toy-zhivotat/"><small>← Предишен</small><span>Той - животът</span></a><a class="all" href="/#sadarzhanie">Всички стихове</a><a class="nx" href="/pat-posoka-tsel/"><small>Следващ →</small><span>Път, посока, цел</span></a></nav>
   <footer><b>Между морето и сърцето</b>Стихове и глас: д-р Красимир Кръчмаров</footer>
