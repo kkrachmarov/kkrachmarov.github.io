@@ -1,0 +1,87 @@
+/* Между морето и сърцето — луксозна книга, фино движение.
+   Шрифтове: Cormorant Garamond (заглавия) + Lora (стихове) — вариант А, чака окончателно решение (D5). */
+@font-face{font-family:Cormorant;font-weight:500;src:url(/assets/fonts/cormorant-garamond-cyrillic-500-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
+@font-face{font-family:Cormorant;font-weight:500;src:url(/assets/fonts/cormorant-garamond-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC;font-display:swap}
+@font-face{font-family:Cormorant;font-weight:600;src:url(/assets/fonts/cormorant-garamond-cyrillic-600-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
+@font-face{font-family:Cormorant;font-weight:600;src:url(/assets/fonts/cormorant-garamond-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC;font-display:swap}
+@font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url(/assets/fonts/cormorant-garamond-cyrillic-500-italic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
+@font-face{font-family:Cormorant;font-weight:500;font-style:italic;src:url(/assets/fonts/cormorant-garamond-latin-500-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC;font-display:swap}
+@font-face{font-family:Lora;src:url(/assets/fonts/lora-cyrillic-400-normal.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
+@font-face{font-family:Lora;src:url(/assets/fonts/lora-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC;font-display:swap}
+@font-face{font-family:Lora;font-style:italic;src:url(/assets/fonts/lora-cyrillic-400-italic.woff2) format("woff2");unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;font-display:swap}
+@font-face{font-family:Lora;font-style:italic;src:url(/assets/fonts/lora-latin-400-italic.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC;font-display:swap}
+
+:root{color-scheme:light;--ivory:#faf6ee;--ink:#2b2522;--soft:#75695f;--gold:#b0823a;--line:#e6d9bf;
+--title:Cormorant,"Times New Roman",Georgia,serif;--body:Lora,Georgia,serif;--bs:18px}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:#ece6db;color:var(--ink);font:17px/1.6 var(--body);overflow-x:clip}
+a{color:inherit}
+button{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+.page{max-width:460px;margin:24px auto 60px;background:var(--ivory);border-radius:28px;box-shadow:0 30px 60px -30px rgba(40,30,20,.4);padding:30px 28px 10px;text-align:center}
+@media(max-width:500px){.page{margin:0;border-radius:0;box-shadow:none;min-height:100vh}}
+.bk{display:block;font:500 12.5px var(--title);letter-spacing:.26em;text-transform:uppercase;color:var(--soft);text-decoration:none}
+.num{font:500 italic 21px var(--title);color:var(--gold);margin:18px 0 0}
+h1{font:600 clamp(34px,10vw,44px)/1.08 var(--title);font-variant-numeric:lining-nums;margin:2px 0 0;letter-spacing:.02em;text-wrap:balance}
+h1.big{font-weight:500;font-size:clamp(40px,12vw,52px);margin-top:16px}
+h1 em{font-weight:500}
+h2{font:500 italic 26px var(--title);color:var(--gold);margin:0 0 14px}
+.by{font:italic 16px var(--body);color:var(--soft);margin:6px 0 0}
+.orn{display:flex;align-items:center;gap:12px;justify-content:center;margin:14px auto 22px;color:var(--gold)}
+.orn i{width:56px;height:1px;background:currentColor}
+.orn s{width:7px;height:7px;transform:rotate(45deg);border:1px solid currentColor}
+
+.pb{position:relative;width:140px;height:140px;border:0;padding:0;background:none;cursor:pointer;display:block;margin:0 auto;border-radius:50%;-webkit-tap-highlight-color:transparent}
+.pb svg.ring{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.trk{fill:none;stroke:var(--line);stroke-width:2.5}
+.prg{fill:none;stroke:var(--gold);stroke-width:3.2;stroke-linecap:round;stroke-dasharray:339.3;stroke-dashoffset:339.3;transition:stroke-dashoffset .25s linear}
+.face{position:absolute;inset:11px;border-radius:50%;display:grid;place-items:center;background:var(--ivory);border:1px solid var(--line);color:var(--gold);transition:background .3s}
+.pb:hover .face{background:#fff9ee}
+.ico{width:34%;height:34%}
+.meta{margin:10px 0 0;font:500 italic 18px var(--title);color:var(--soft)}
+.meta .t{display:block;font:13px var(--body);font-style:normal;opacity:.85;font-variant-numeric:tabular-nums}
+.skips{display:flex;justify-content:center;gap:8px;margin-top:8px}
+.sk{min-height:44px;padding:0 14px;border-radius:22px;border:1px solid var(--line);background:none;color:var(--soft);cursor:pointer;font:14px var(--body)}
+.err{color:#8a3b2a;font-size:14px;margin:10px 0 0}
+
+figure{margin:24px 0 0}
+.ph{padding:9px;border:1px solid var(--line);background:#fffdf8}
+.ph img,.ph .scene{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.scene svg{display:block;width:100%;height:100%}
+figcaption{font:500 italic 17px var(--title);color:var(--soft);margin-top:8px}
+
+.sep{color:var(--gold);margin:30px 0 8px;font:500 20px var(--title);letter-spacing:.6em;padding-left:.6em}
+.tools{display:flex;justify-content:center;gap:6px;margin:6px 0 0;color:var(--soft);font-size:13px;align-items:center}
+.tools .sk{min-width:44px;padding:0 10px}
+.dedic{font:italic 16px var(--body);color:var(--soft);margin:22px 0 0}
+.poem{font:var(--bs)/1.7 var(--body);margin:16px auto 0;text-align:left;max-width:34em}
+.poem p{margin:0 0 1.1em}
+.poem span{display:block;padding-left:1.3em;text-indent:-1.3em}
+.sign{font-style:italic;color:var(--soft);font-size:15px;margin-top:1.4em;text-align:right;line-height:1.5}
+
+nav{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:10px;margin:36px 0 0;padding-top:18px;border-top:1px solid var(--line);text-align:left}
+nav a{display:flex;flex-direction:column;justify-content:center;min-height:54px;text-decoration:none}
+nav small{font-size:12.5px;color:var(--soft)}
+nav span{font:500 20px/1.15 var(--title);font-variant-numeric:lining-nums}
+nav .all{align-items:center;text-align:center;font:italic 14px var(--body);color:var(--soft);padding:0 6px}
+nav .nx{text-align:right;align-items:flex-end}
+nav .off{visibility:hidden}
+footer{padding:26px 0;color:var(--soft);font-size:12.5px}
+footer b{display:block;font:500 17px var(--title);color:var(--ink);letter-spacing:.04em}
+
+.home .pref{text-align:left;margin-top:34px}
+.home .pref h2{text-align:center}
+.home .pref p{margin:0 0 1em;font-size:16.5px;line-height:1.75;text-indent:1.4em}
+.toc{list-style:none;margin:0;padding:0;text-align:left}
+.toc a{display:flex;gap:14px;align-items:baseline;padding:11px 4px;border-bottom:1px solid var(--line);text-decoration:none;min-height:44px}
+.toc .rn{flex:none;width:2.6em;text-align:right;font:500 italic 16px var(--title);color:var(--gold)}
+.toc .tt{font:500 21px/1.2 var(--title);font-variant-numeric:lining-nums}
+.lead{font-size:16px;color:var(--soft)}
+
+.js .reveal{opacity:0;transform:translateY(8px);transition:opacity 1.2s ease,transform 1.2s ease}
+.js .reveal.in{opacity:1;transform:none}
+.sh rect{animation:sh 6s ease-in-out infinite}.sh rect:nth-child(2n){animation-delay:-2s}.sh rect:nth-child(3n){animation-delay:-4s}
+@keyframes sh{0%,100%{opacity:.3}50%{opacity:.9}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .reveal{opacity:1;transform:none}}
