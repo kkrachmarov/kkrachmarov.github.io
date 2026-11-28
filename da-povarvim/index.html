@@ -23,8 +23,8 @@
     <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="54"/><circle class="prg" id="prg" cx="60" cy="60" r="54"/></svg>
     <span class="face"><svg class="ico" id="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
   </button>
-  <div class="meta">Чуйте автора<span class="t" id="t">0:00 / 0:45</span></div>
-  <div class="skips"><button class="sk" data-d="-10">↺ 10 сек.</button><button class="sk" data-d="10">10 сек. ↻</button></div>
+  <div class="meta">Чуйте автора</div>
+  <div class="seek"><span class="t" id="cur">0:00</span><input type="range" id="seek" min="0" max="1000" step="1" value="0" aria-label="Позиция в записа"><span class="t" id="dur">0:45</span></div>
   <p class="err" id="err" hidden>Записът не се зареди. Проверете интернет връзката и опитайте отново.</p>
   <audio id="au" preload="metadata" src="/assets/audio/da-povarvim.mp3"></audio>
 
@@ -33,7 +33,7 @@
   <div class="sep" aria-hidden="true">· · ·</div>
   <div class="tools">Текст <button class="sk" id="minus" aria-label="По-малък текст">А−</button><button class="sk" id="plus" aria-label="По-голям текст">А+</button></div>
   
-  <div class="poem" id="poem"><p><span class="reveal">Навън вали, но нека да излезем, чадър над мене разтвори,</span><span class="reveal">че от побелялата глава дъждът да не отмие</span><span class="reveal">и малкото останало във нея при опита си нещо да твори.</span></p><p><span class="reveal">И нека повървим, макар и мълчаливо, държейки се с ръце един за друг,</span><span class="reveal">така и по-уверено ще крачим, ей тъй - на старостта напук!</span></p><p><span class="reveal">И ако пътьом някой се препъне, то нека да съм аз, а ти не си!</span><span class="reveal">Не ме подкрепяй, може да те повлека,</span><span class="reveal">защото искам да останеш - една сълза свещта да загаси.</span></p><p class="sign reveal">26.08.2025 г.<br>(Балчик)</p></div>
+  <div class="poem" id="poem"><p><span class="reveal">Навън вали, но нека да излезем, чадър над мене разтвори,</span><span class="reveal">че от побелялата глава дъждът да не отмие</span><span class="reveal">и малкото останало във нея при опита си нещо да твори.</span></p><p><span class="reveal">И нека повървим, макар и мълчаливо, държейки се с ръце един за друг,</span><span class="reveal">така и по-уверено ще крачим, ей тъй - на старостта напук!</span></p><p><span class="reveal">И ако пътьом някой се препъне, то нека да съм аз, а ти не си!</span><span class="reveal">Не ме подкрепяй, може да те повлека,</span><span class="reveal">защото искам да останеш - една сълза свещта да загаси.</span></p><p class="sign reveal">26.08.2025 г.<br>гр. Балчик</p></div>
 
   <nav aria-label="Други стихове"><a href="/zaedno/"><small>← Предишен</small><span>Заедно</span></a><a class="all" href="/#sadarzhanie">Всички стихове</a><a class="nx" href="/santimentalno/"><small>Следващ →</small><span>Сантиментално</span></a></nav>
   <footer><b>Между морето и сърцето</b>Стихове и глас: д-р Красимир Кръчмаров</footer>
