@@ -23,8 +23,8 @@
     <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="54"/><circle class="prg" id="prg" cx="60" cy="60" r="54"/></svg>
     <span class="face"><svg class="ico" id="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
   </button>
-  <div class="meta">Чуйте автора<span class="t" id="t">0:00 / 0:59</span></div>
-  <div class="skips"><button class="sk" data-d="-10">↺ 10 сек.</button><button class="sk" data-d="10">10 сек. ↻</button></div>
+  <div class="meta">Чуйте автора</div>
+  <div class="seek"><span class="t" id="cur">0:00</span><input type="range" id="seek" min="0" max="1000" step="1" value="0" aria-label="Позиция в записа"><span class="t" id="dur">0:59</span></div>
   <p class="err" id="err" hidden>Записът не се зареди. Проверете интернет връзката и опитайте отново.</p>
   <audio id="au" preload="metadata" src="/assets/audio/vremeto.mp3"></audio>
 
@@ -33,7 +33,7 @@
   <div class="sep" aria-hidden="true">· · ·</div>
   <div class="tools">Текст <button class="sk" id="minus" aria-label="По-малък текст">А−</button><button class="sk" id="plus" aria-label="По-голям текст">А+</button></div>
   
-  <div class="poem" id="poem"><p><span class="reveal">Да, времето неудържимо бърза, светът е, казват, динамичен</span><span class="reveal">и всичко някак се променя - в обществен план и личен.</span></p><p><span class="reveal">И питам се - във тая надпревара, дали пък аз не изоставам,</span><span class="reveal">нима промените ще чакат пригоден за да стана?</span></p><p><span class="reveal">А хората от мойто време към новостите са невежи,</span><span class="reveal">опитват плахо да общуват в обществените мрежи.</span></p><p><span class="reveal">За аналогов тип минават - във друго време са живяли</span><span class="reveal">и даже снизходително ги гледат съвременните &quot;дигитали&quot;.</span></p><p><span class="reveal">Дилема тука нека има, дано е безконфликтно -</span><span class="reveal">едно отпада, друго се надгражда - естествено и експлицитно.</span></p><p><span class="reveal">А в прехода да не забравим човешкото в човека -</span><span class="reveal">без него всичко е напразно. Да го запазим! Нека!</span></p><p class="sign reveal">09.07.2024 г.<br>(кранево)</p></div>
+  <div class="poem" id="poem"><p><span class="reveal">Да, времето неудържимо бърза, светът е, казват, динамичен</span><span class="reveal">и всичко някак се променя - в обществен план и личен.</span></p><p><span class="reveal">И питам се - във тая надпревара, дали пък аз не изоставам,</span><span class="reveal">нима промените ще чакат пригоден за да стана?</span></p><p><span class="reveal">А хората от мойто време към новостите са невежи,</span><span class="reveal">опитват плахо да общуват в обществените мрежи.</span></p><p><span class="reveal">За аналогов тип минават - във друго време са живяли</span><span class="reveal">и даже снизходително ги гледат съвременните &quot;дигитали&quot;.</span></p><p><span class="reveal">Дилема тука нека има, дано е безконфликтно -</span><span class="reveal">едно отпада, друго се надгражда - естествено и експлицитно.</span></p><p><span class="reveal">А в прехода да не забравим човешкото в човека -</span><span class="reveal">без него всичко е напразно. Да го запазим! Нека!</span></p><p class="sign reveal">09.07.2024 г.<br>с. Кранево</p></div>
 
   <nav aria-label="Други стихове"><a href="/pat-posoka-tsel/"><small>← Предишен</small><span>Път, посока, цел</span></a><a class="all" href="/#sadarzhanie">Всички стихове</a><a class="nx" href="/molitva/"><small>Следващ →</small><span>Молитва</span></a></nav>
   <footer><b>Между морето и сърцето</b>Стихове и глас: д-р Красимир Кръчмаров</footer>
