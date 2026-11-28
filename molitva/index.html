@@ -23,8 +23,8 @@
     <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="54"/><circle class="prg" id="prg" cx="60" cy="60" r="54"/></svg>
     <span class="face"><svg class="ico" id="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
   </button>
-  <div class="meta">Чуйте автора<span class="t" id="t">0:00 / 0:17</span></div>
-  <div class="skips"><button class="sk" data-d="-10">↺ 10 сек.</button><button class="sk" data-d="10">10 сек. ↻</button></div>
+  <div class="meta">Чуйте автора</div>
+  <div class="seek"><span class="t" id="cur">0:00</span><input type="range" id="seek" min="0" max="1000" step="1" value="0" aria-label="Позиция в записа"><span class="t" id="dur">0:17</span></div>
   <p class="err" id="err" hidden>Записът не се зареди. Проверете интернет връзката и опитайте отново.</p>
   <audio id="au" preload="metadata" src="/assets/audio/molitva.mp3"></audio>
 
@@ -33,7 +33,7 @@
   <div class="sep" aria-hidden="true">· · ·</div>
   <div class="tools">Текст <button class="sk" id="minus" aria-label="По-малък текст">А−</button><button class="sk" id="plus" aria-label="По-голям текст">А+</button></div>
   
-  <div class="poem" id="poem"><p><span class="reveal">Боже Господи, помилуй</span><span class="reveal">твоя раб несъвършен,</span><span class="reveal">греховете опрости му</span><span class="reveal">добродетели дари му,</span><span class="reveal">благочестив да бъде и смирен,</span><span class="reveal">към Твойта святост възвисен.</span><span class="reveal">Амен !</span></p><p class="sign reveal">26.12.2024 г.</p></div>
+  <div class="poem" id="poem"><p><span class="reveal">Боже Господи, помилуй</span><span class="reveal">твоя раб несъвършен,</span><span class="reveal">греховете опрости му</span><span class="reveal">добродетели дари му,</span><span class="reveal">благочестив да бъде и смирен,</span><span class="reveal">към Твойта святост възвисен.</span><span class="reveal">Амен !</span></p><p class="sign reveal">26.12.2024 г.<br>гр. Балчик</p></div>
 
   <nav aria-label="Други стихове"><a href="/vremeto/"><small>← Предишен</small><span>Времето и ние в него</span></a><a class="all" href="/#sadarzhanie">Всички стихове</a><a class="nx" href="/"><small>Начало →</small><span>Съдържание</span></a></nav>
   <footer><b>Между морето и сърцето</b>Стихове и глас: д-р Красимир Кръчмаров</footer>
