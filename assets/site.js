@@ -74,17 +74,6 @@
     }
   }
 
-  // Размер на текста (запомня се на този телефон)
-  var poem = document.getElementById('poem');
-  if (poem) {
-    var sc = [0.9, 1, 1.12, 1.26], n = 1;
-    try { var v = localStorage.getItem('fs'); if (v !== null) n = Math.min(3, Math.max(0, Number(v) || 0)); } catch (e) {}
-    var size = function () { poem.style.fontSize = 'calc(var(--bs) * ' + sc[n] + ')'; try { localStorage.setItem('fs', n); } catch (e) {} };
-    size();
-    document.getElementById('minus').addEventListener('click', function () { if (n > 0) { n--; size(); } });
-    document.getElementById('plus').addEventListener('click', function () { if (n < 3) { n++; size(); } });
-  }
-
   // Плавно появяване на стиховете
   var rv = document.querySelectorAll('.reveal');
   if ('IntersectionObserver' in window) {

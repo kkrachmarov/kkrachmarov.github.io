@@ -64,7 +64,8 @@ figure{margin:24px 0 0}
 figcaption{font:500 italic 17px var(--title);color:var(--soft);margin-top:8px}
 
 .sep{color:var(--gold);margin:30px 0 8px;font:500 20px var(--title);letter-spacing:.6em;padding-left:.6em}
-.tools{display:flex;justify-content:center;gap:6px;margin:6px 0 0;color:var(--soft);font-size:13px;align-items:center}
+.tools,figcaption{display:none}
+.tools-old{display:flex;justify-content:center;gap:6px;margin:6px 0 0;color:var(--soft);font-size:13px;align-items:center}
 .tools .sk{min-width:44px;padding:0 10px}
 .dedic{font:italic 16px var(--body);color:var(--soft);margin:22px 0 0}
 .poem{font:var(--bs)/1.7 var(--body);margin:16px auto 0;text-align:left;max-width:34em}
