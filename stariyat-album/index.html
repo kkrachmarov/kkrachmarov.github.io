@@ -23,8 +23,8 @@
     <svg class="ring" viewBox="0 0 120 120" aria-hidden="true"><circle class="trk" cx="60" cy="60" r="54"/><circle class="prg" id="prg" cx="60" cy="60" r="54"/></svg>
     <span class="face"><svg class="ico" id="ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
   </button>
-  <div class="meta">Чуйте автора<span class="t" id="t">0:00 / 1:03</span></div>
-  <div class="skips"><button class="sk" data-d="-10">↺ 10 сек.</button><button class="sk" data-d="10">10 сек. ↻</button></div>
+  <div class="meta">Чуйте автора</div>
+  <div class="seek"><span class="t" id="cur">0:00</span><input type="range" id="seek" min="0" max="1000" step="1" value="0" aria-label="Позиция в записа"><span class="t" id="dur">1:03</span></div>
   <p class="err" id="err" hidden>Записът не се зареди. Проверете интернет връзката и опитайте отново.</p>
   <audio id="au" preload="metadata" src="/assets/audio/stariyat-album.mp3"></audio>
 
@@ -33,7 +33,7 @@
   <div class="sep" aria-hidden="true">· · ·</div>
   <div class="tools">Текст <button class="sk" id="minus" aria-label="По-малък текст">А−</button><button class="sk" id="plus" aria-label="По-голям текст">А+</button></div>
   
-  <div class="poem" id="poem"><p><span class="reveal">Ей тъй във размисъл съм седнал и стария албум разгръщам.</span><span class="reveal">Те снимките сами говорят, назад във времето ме връщат.</span></p><p><span class="reveal">Едни от образите зная, а други слабо разпознавам,</span><span class="reveal">за трети пък какво да кажа - дори и спомен нямам.</span></p><p><span class="reveal">Макар грижливо подредени и те кат&#x27; мен са остарели,</span><span class="reveal">загубили са светлосенки, а други просто пожълтели.</span></p><p><span class="reveal">Но тези снимки черно-бели събуждат спомените цветни -</span><span class="reveal">събития значими, трайни или пък случки мимолетни.</span></p><p><span class="reveal">Аз знам, че времето не спира със кадъра направен,</span><span class="reveal">но то е миг, усмивка, образ към бъдното отправен.</span></p><p><span class="reveal">Дано след мене има други албума стари да прелистят,</span><span class="reveal">те нови снимки да добавят и родовата памет да допишат.</span></p><p class="sign reveal">4.07.2023 г.<br>(кранево)</p></div>
+  <div class="poem" id="poem"><p><span class="reveal">Ей тъй във размисъл съм седнал и стария албум разгръщам.</span><span class="reveal">Те снимките сами говорят, назад във времето ме връщат.</span></p><p><span class="reveal">Едни от образите зная, а други слабо разпознавам,</span><span class="reveal">за трети пък какво да кажа - дори и спомен нямам.</span></p><p><span class="reveal">Макар грижливо подредени и те кат&#x27; мен са остарели,</span><span class="reveal">загубили са светлосенки, а други просто пожълтели.</span></p><p><span class="reveal">Но тези снимки черно-бели събуждат спомените цветни -</span><span class="reveal">събития значими, трайни или пък случки мимолетни.</span></p><p><span class="reveal">Аз знам, че времето не спира със кадъра направен,</span><span class="reveal">но то е миг, усмивка, образ към бъдното отправен.</span></p><p><span class="reveal">Дано след мене има други албума стари да прелистят,</span><span class="reveal">те нови снимки да добавят и родовата памет да допишат.</span></p><p class="sign reveal">4.07.2023 г.<br>с. Кранево</p></div>
 
   <nav aria-label="Други стихове"><a href="/na-vnutsite/"><small>← Предишен</small><span>На внуците с любов</span></a><a class="all" href="/#sadarzhanie">Всички стихове</a><a class="nx" href="/neka-dnite-mi/"><small>Следващ →</small><span>Нека дните ми да бъдат като този...</span></a></nav>
   <footer><b>Между морето и сърцето</b>Стихове и глас: д-р Красимир Кръчмаров</footer>
