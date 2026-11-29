@@ -59,7 +59,10 @@ h2{font:500 italic 26px var(--title);color:var(--gold);margin:0 0 14px}
 
 figure{margin:24px 0 0}
 .ph{padding:9px;border:1px solid var(--line);background:#fffdf8}
-.ph img,.ph .scene{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.ph .scene{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}
+.ph img{display:block;width:100%;height:auto}
+figcaption.cr{display:block;margin:8px 0 0;font:400 12px/1.4 var(--body);color:var(--soft);text-align:center}
+.cr a{color:inherit}
 .scene svg{display:block;width:100%;height:100%}
 figcaption{font:500 italic 17px var(--title);color:var(--soft);margin-top:8px}
 
